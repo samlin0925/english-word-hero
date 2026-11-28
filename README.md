@@ -6,6 +6,8 @@
 
 **▶ 線上試玩：** https://samlin0925.github.io/english-word-hero/
 
+![遊戲執行畫面](desc.PNG)
+
 ---
 
 ## ✨ 特色
