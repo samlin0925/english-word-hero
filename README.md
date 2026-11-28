@@ -24,12 +24,6 @@
 ### 直接玩
 下載 `index.html`，用瀏覽器打開即可。
 
-### 發布成網頁（GitHub Pages）
-1. Fork 或上傳本專案到你的 GitHub
-2. 進入 **Settings → Pages**
-3. Source 選 **Deploy from a branch**，Branch 選 `main`、資料夾選 `/ (root)`，按 **Save**
-4. 約一分鐘後即可從 `https://<帳號>.github.io/<repo 名稱>/` 開啟
-
 ## 📚 匯入自己的單字
 
 到遊戲中的「📚 單字本」，一行一個單字，英文在前、中文在後：
