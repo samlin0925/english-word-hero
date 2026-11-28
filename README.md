@@ -4,7 +4,7 @@
 
 一個開啟就能玩的英文單字練習遊戲。孩子打造自己的角色，在冒險地圖上一關關前進，答對單字就能攻擊怪物；答錯的字會變成「遺忘大魔王」，直到真正記住為止。
 
-**▶ 線上試玩：** https://samlin0925.github.io/word-hero/
+**▶ 線上試玩：** https://samlin0925.github.io/english-word-hero/
 
 ---
 
